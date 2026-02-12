@@ -1,0 +1,54 @@
+body{
+    background:linear-gradient(135deg,#00b4db,#0083b0);
+    font-family:Poppins;
+    padding:40px;
+}
+
+.title{
+    text-align:center;
+    color:white;
+    margin-bottom:30px;
+}
+
+.history-container{
+    max-width:900px;
+    margin:auto;
+}
+
+.order-box{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    margin-bottom:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.items{
+    margin-top:15px;
+    border-top:1px solid #eee;
+    padding-top:10px;
+}
+
+.item-row{
+    display:flex;
+    justify-content:space-between;
+    padding:6px 0;
+}
+
+.total{
+    text-align:right;
+    margin-top:10px;
+    color:#0083b0;
+}
+
+.back-btn{
+    display:block;
+    text-align:center;
+    margin-top:30px;
+    background:white;
+    padding:10px;
+    border-radius:8px;
+    text-decoration:none;
+    color:#0083b0;
+    font-weight:600;
+}

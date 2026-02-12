@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#00b4db,#0083b0);
+}
+
+.main-container{
+    max-width:1400px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+/* Header */
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:40px;
+    color:white;
+}
+
+.back-btn{
+    background:white;
+    color:#0083b0;
+    padding:8px 14px;
+    border-radius:6px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+/* Drug Grid */
+.drug-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+/* Drug Card */
+.drug-card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.drug-card:hover{
+    transform:translateY(-8px);
+}
+
+.drug-card h3{
+    margin-bottom:10px;
+    color:#0083b0;
+}
+
+.drug-card p{
+    font-size:14px;
+    margin-bottom:15px;
+    color:#555;
+}
+
+/* Availability Badge */
+.available{
+    background:green;
+    color:white;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:12px;
+}
+
+/* No Drugs */
+.no-drug{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    grid-column:1/-1;
+}

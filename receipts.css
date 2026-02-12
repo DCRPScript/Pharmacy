@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#00b4db,#0083b0);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.receipt-box{
+    background:white;
+    width:900px;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.3);
+}
+
+.receipt-header{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.receipt-header h1{
+    color:#0083b0;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-bottom:20px;
+}
+
+th{
+    background:#0083b0;
+    color:white;
+    padding:12px;
+}
+
+td{
+    padding:12px;
+    text-align:center;
+    border-bottom:1px solid #ddd;
+}
+
+tr:hover{
+    background:#f5f5f5;
+}
+
+.total-section{
+    text-align:right;
+    font-size:20px;
+    font-weight:600;
+    margin-top:15px;
+}
+
+.receipt-footer{
+    text-align:center;
+    margin-top:20px;
+}
+
+.receipt-footer button,
+.receipt-footer a{
+    padding:10px 20px;
+    margin:10px;
+    border:none;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.receipt-footer button{
+    background:green;
+    color:white;
+}
+
+.receipt-footer a{
+    background:#0083b0;
+    color:white;
+}
+
+@media print{
+    body{
+        background:white;
+    }
+    .receipt-footer{
+        display:none;
+    }
+}

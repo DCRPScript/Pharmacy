@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#00b4db,#0083b0);
+}
+
+/* Login Container */
+.wrapper{
+    width:400px;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.2);
+    animation:fadeIn 0.6s ease;
+}
+
+.wrapper h2{
+    text-align:center;
+    margin-bottom:10px;
+    color:#0083b0;
+}
+
+.wrapper p{
+    text-align:center;
+    margin-bottom:25px;
+    font-size:14px;
+    color:#555;
+}
+
+/* Form Group */
+.form-group{
+    margin-bottom:18px;
+}
+
+.form-group label{
+    font-size:14px;
+    font-weight:500;
+    margin-bottom:5px;
+    display:block;
+}
+
+.form-control{
+    width:100%;
+    padding:10px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    outline:none;
+    transition:0.3s;
+}
+
+.form-control:focus{
+    border-color:#00b4db;
+    box-shadow:0 0 8px rgba(0,180,219,0.3);
+}
+
+/* Error Text */
+.help-block{
+    font-size:12px;
+    color:red;
+    margin-top:5px;
+}
+
+/* Login Button */
+.btn-primary{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#0083b0;
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn-primary:hover{
+    background:#006f95;
+}
+
+/* Signup link */
+.wrapper a{
+    color:#0083b0;
+    text-decoration:none;
+}
+
+.wrapper a:hover{
+    text-decoration:underline;
+}
+
+/* Animation */
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
